@@ -1,0 +1,7 @@
+-- CaptchaLa — MyBB plugin schema.
+--
+-- Intentionally empty. The plugin manages its data through MyBB's settings
+-- API (mybb_settings + mybb_settinggroups), populated by captchala_install()
+-- in inc/plugins/captchala.php. No custom tables are required.
+--
+-- This file is kept so future schema migrations have an obvious home.

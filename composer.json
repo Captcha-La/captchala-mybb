@@ -1,0 +1,50 @@
+{
+    "name": "captchala/mybb",
+    "type": "mybb-plugin",
+    "description": "CaptchaLa CAPTCHA + anti-spam plugin for MyBB 1.8.x. Smart CAPTCHA + anti-spam, protects registration, login, lost password, new thread, new reply and quick reply forms via the CaptchaLa challenge widget.",
+    "homepage": "https://captcha.la/",
+    "version": "1.0.1",
+    "time": "2026-05-07",
+    "keywords": [
+        "mybb",
+        "plugin",
+        "captcha",
+        "captchala",
+        "anti-spam",
+        "spambot",
+        "captcha-alternative",
+        "hcaptcha-alternative",
+        "turnstile-alternative"
+    ],
+    "license": "LGPL-3.0-or-later",
+    "authors": [
+        {
+            "name": "CaptchaLa",
+            "email": "supply@captcha.la",
+            "homepage": "https://captcha.la/",
+            "role": "Lead Developer"
+        }
+    ],
+    "support": {
+        "email": "supply@captcha.la",
+        "issues": "https://github.com/Captcha-La/captchala-mybb/issues",
+        "source": "https://github.com/Captcha-La/captchala-mybb"
+    },
+    "require": {
+        "php": ">=8.0.0",
+        "captchala/captchala-php": "^1.2.8"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true,
+        "vendor-dir": "inc/plugins/captchala/vendor"
+    },
+    "extra": {
+        "display-name": "CaptchaLa",
+        "soft-require": {
+            "mybb/mybb": ">=1.8.0"
+        }
+    }
+}
